@@ -19,9 +19,18 @@ second without a design decision per document.
 
 ## Quick start (one minute, from a clean clone)
 
+You need Python 3.12 or newer: check with `python3 --version`, because the one that comes with a Mac's developer
+tools can be older. On Ubuntu or Debian, run `sudo apt install python3-venv` once first. On Windows, run these in Git Bash (it comes
+with Git), where the two lines that make and turn on the environment are `python -m venv .venv` and
+`. .venv/Scripts/activate`.
+
 ```bash
 git clone https://github.com/RobBrautigam/html-deliverable.git
 cd html-deliverable
+
+# its own environment: Ubuntu, Debian and Homebrew refuse a plain pip install
+python3 -m venv .venv
+. .venv/bin/activate
 
 # the only dependency, and only for markdown input
 pip install markdown
